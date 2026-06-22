@@ -1,0 +1,15 @@
+[project]
+name = "marketlens"
+version = "0.1.0"
+requires-python = ">=3.12"
+
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "langgraph",
+    "langchain",
+    "langchain-anthropic",
+    "python-dotenv",
+    "requests",
+    "pydantic"
+]
